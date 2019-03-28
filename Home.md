@@ -1,6 +1,8 @@
 # Welcome to the LegoHouse wiki!
 
-This project was released multiple times, once just after it was turned in, and once after having it peer reviewed by two classmates.
+This project was released multiple times:
+- once just after it was turned in.
+- once after having it peer reviewed by two classmates.
 
 ### Discussion
 This project was made in the week following [Cupcake](https://github.com/Castau/CupCake).  
