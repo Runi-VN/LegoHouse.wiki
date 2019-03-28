@@ -24,7 +24,7 @@ Changes made after the first release includes, but are not limited to:
 - Taken use of the Github releases system. I plan to make a 1.0, 1.5 and 2.0.
 - Fixed PlantUML Navigational Diagram to be more concise.
 - Simplified the projects ReadMe.md as discussed, moved less important points to wiki.
-- Put Javadoc online!
+- Put Javadoc [online](https://runi-vn.github.io/LegoHouse)!
 
 ## Reflections:
 During the peer review the concept of 
